@@ -84,3 +84,28 @@ This activity includes test case design, CI/CD pipeline flow, test failure handl
 - Activity 4: Dockerized Backend Completed
 - Activity 5: Test Cases and CI/CD Documentation Completed
 
+## Activity 6 - API Security
+
+This activity focuses on identifying security risks, defining security requirements, and preparing security test cases for the Task Management API.
+
+### Security Documentation
+
+| File | Description |
+|---|---|
+| [SECURITY.md](SECURITY.md) | API security policies, access control, and RBAC |
+| [SECURITY-RISKS.md](SECURITY-RISKS.md) | Security risk assessment and mitigation strategies |
+| [SECURITY-TEST-CASES.md](SECURITY-TEST-CASES.md) | Planned security test cases and expected results |
+| [SECURITY-REVIEW.md](SECURITY-REVIEW.md) | Overall security review and recommendations |
+
+### Security Topics
+
+- Authentication and Authorization
+- Role-Based Access Control (RBAC)
+- Data Protection
+- Input Validation
+- SQL Injection Prevention
+- Rate Limiting
+- Sensitive Data Protection
+- Security Testing
+
+**Note:** The security documents describe proposed requirements and improvements. Advanced security features have not yet been implemented in the current backend.
