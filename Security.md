@@ -55,3 +55,33 @@ The API uses Role-Based Access Control (RBAC) to manage user permissions.
 | Update Tasks | Yes | Team Tasks | Own Tasks |
 | Delete Tasks | Yes | Team Tasks | Own Tasks |
 | Manage Roles | Yes | No | No |
+
+## Sensitive API Endpoints
+
+The following endpoints are currently implemented in the backend.
+
+| Endpoint | Method | Security Level | Security Requirement |
+|---|---|---|---|
+| / | GET | Low | No authentication required |
+| /api/tasks | GET | Medium-High | Authentication and authorization should be required |
+
+### Security Analysis
+
+**1. GET /**
+- Returns the API server status.
+- Does not expose sensitive information.
+- No authentication is required.
+
+**2. GET /api/tasks**
+- Returns the list of tasks.
+- May expose private task information.
+- Should be protected against unauthorized access.
+- Authentication and role-based authorization should be implemented.
+
+### Implementation Status
+
+The current backend only implements two GET endpoints.
+
+Login, registration, user management, and task modification endpoints are not currently implemented.
+
+The security requirements described above are recommendations for improving the API.
